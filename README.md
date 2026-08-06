@@ -76,4 +76,4 @@ hanno pagato.
 
 Rispondo dal lunedì al venerdì, 9:00–12:00 e 15:00–18:00.
 
-<!-- Ultimo aggiornamento: agosto 2026 -->
+<!-- Ultimo aggiornamento: 6 agosto 2026 -->
