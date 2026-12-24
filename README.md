@@ -29,14 +29,41 @@ integrazioni fra sistemi che prima non si parlavano.
 nostri server in Europa: nessuna installazione da gestire, aggiornamenti
 compresi, e i dati di ogni cliente separati da quelli degli altri.
 
-### Qualche prodotto
+### I prodotti principali
 
-| Prodotto | A chi serve | Dove si vede |
+| Prodotto | A chi serve | Cosa fa |
 |---|---|---|
-| **OMS** | Mercatini dell'usato e negozi in conto vendita: presa in carico, etichette, vendite, liquidazioni, registro degli affari | [oxysoft.it/mercatini.htm](https://www.oxysoft.it/mercatini.htm) |
-| **Agendola** | Chi lavora su appuntamento — parrucchieri, estetiste, barbieri, massaggi, unghie, tatuaggi: agenda del personale, prenotazione online, clienti | [agendola.it](https://www.agendola.it) |
-| **Marketing 3000** | Gestionale per PMI commerciali e manifatturiere: ciclo attivo e passivo, magazzino, produzione | [oxysoft.it](https://www.oxysoft.it) |
-| **Portale assistenza** | Hub multi-prodotto per i ticket dei clienti Oxysoft | [assistenza.oxysoft.it](https://assistenza.oxysoft.it) |
+| **[OMS](https://www.oxysoft.it/software-gestionale-mercatino-usato.htm)** | Mercatini dell'usato e negozi in conto vendita | Presa in carico, etichette, vendite, liquidazioni, registro degli affari, regime del margine |
+| **[Marketing3000](https://www.oxysoft.it/software-gestionale-per-aziende.htm)** | PMI commerciali, di produzione e di servizi | Magazzino, ciclo attivo e passivo, contabilità, fatturazione elettronica |
+| **[Marketing3000 Metal](https://www.oxysoft.it/gestionale-software-metalmeccaniche.htm)** | Officine, carpenterie e aziende metalmeccaniche | Distinte base multilivello, commesse, avanzamento di produzione, magazzino materie prime |
+
+Per chi lavora su appuntamento c'è [Agendola](https://www.agendola.it): agenda del
+personale, prenotazione online e clienti. Il resto del catalogo è su
+[oxysoft.it](https://www.oxysoft.it).
+
+## Cosa trovi qui
+
+I gestionali qui sopra sono in repository privati: contengono il codice che
+vendo, ed è lì che va quasi tutto il lavoro che vedi nel grafico dei contributi.
+Di pubblico c'è quello che posso condividere senza togliere niente ai clienti
+che l'hanno pagato.
+
+**Plugin per WordPress e WooCommerce** — la famiglia [OxyWP](https://oxywp.com/),
+codice GPL:
+
+- [OxyArea](https://github.com/MorfeoIT/oxyarea) — area riservata per i clienti
+  di un sito WordPress: accesso, ruoli, bacheche, pagine protette
+- [OxySuppliers](https://github.com/MorfeoIT/oxysuppliers-for-woocommerce) —
+  fornitori, fabbisogni, ordini d'acquisto e ricezione merce in WooCommerce
+- [OxyDDT](https://github.com/MorfeoIT/oxyddt-for-woocommerce) — documenti di
+  trasporto italiani a partire dagli ordini WooCommerce
+
+**Altri progetti**
+
+- [Trionfo](https://github.com/MorfeoIT/trionfo) — il tressette con trionfo,
+  giocabile nel browser
+- [TextEditor](https://github.com/MorfeoIT/TextEditor) — un editor di testo a
+  schede per Windows
 
 ## Come lavoro
 
@@ -56,17 +83,11 @@ compresi, e i dati di ogni cliente separati da quelli degli altri.
 
 ## Con cosa lavoro
 
-`TypeScript` · `Next.js` · `React` · `PostgreSQL` · `Prisma` · `Python` ·
-`.NET` · `Visual Basic` · `Docker` · `Traefik` · `Debian`
+`TypeScript` · `Next.js` · `React` · `PHP` · `WordPress` · `PostgreSQL` ·
+`Prisma` · `Python` · `.NET` · `Visual Basic` · `Docker` · `Traefik` · `Debian`
 
 I prodotti storici sono desktop Windows e li sto migrando per gradi; quelli
 nuovi nascono web e girano in container su server nostri, in Europa.
-
-## Perché quasi tutto è privato
-
-I repository dei prodotti sono privati: contengono il codice che vendo. Qui
-trovi quello che posso condividere senza togliere niente ai clienti che lo
-hanno pagato.
 
 ## Contatti
 
@@ -74,6 +95,6 @@ hanno pagato.
 
 📞 [0532 464662](tel:+390532464662) · ✉️ [info@oxysoft.it](mailto:info@oxysoft.it) · 🌐 [oxysoft.it](https://www.oxysoft.it)
 
-Rispondo dal lunedì al venerdì, 9:00–12:00 e 15:00–18:00.
+Rispondo dal lunedì al giovedì 9:00–18:30, il venerdì 9:00–17:00.
 
-<!-- Ultimo aggiornamento: 6 agosto 2026 -->
+<!-- Ultimo aggiornamento: 24 dicembre 2026 -->
