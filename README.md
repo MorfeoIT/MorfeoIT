@@ -57,6 +57,12 @@ codice GPL:
   fornitori, fabbisogni, ordini d'acquisto e ricezione merce in WooCommerce
 - [OxyDDT](https://github.com/MorfeoIT/oxyddt-for-woocommerce) — documenti di
   trasporto italiani a partire dagli ordini WooCommerce
+- [OxyCatalog](https://github.com/MorfeoIT/oxycatalog-for-woocommerce) —
+  catalogo prodotti in PDF da WooCommerce, per categoria e sottocategoria
+- [OxyEasy](https://github.com/MorfeoIT/oxyeasy-mobile-product-upload) —
+  caricare gli articoli su WooCommerce dal telefono, foto comprese
+- [OxyWait](https://github.com/MorfeoIT/oxywait-for-bookly) — lista d'attesa
+  per Bookly, quando non c'è un orario libero
 
 **Altri progetti**
 
