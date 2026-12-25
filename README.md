@@ -53,6 +53,8 @@ codice GPL:
 
 - [OxyArea](https://github.com/MorfeoIT/oxyarea) — area riservata per i clienti
   di un sito WordPress: accesso, ruoli, bacheche, pagine protette
+- [OxyProfit](https://github.com/MorfeoIT/oxyprofit-for-woocommerce) — quanto resta
+  davvero di ogni ordine, tolti costi, commissioni, spedizioni e rimborsi
 - [OxySuppliers](https://github.com/MorfeoIT/oxysuppliers-for-woocommerce) —
   fornitori, fabbisogni, ordini d'acquisto e ricezione merce in WooCommerce
 - [OxyDDT](https://github.com/MorfeoIT/oxyddt-for-woocommerce) — documenti di
